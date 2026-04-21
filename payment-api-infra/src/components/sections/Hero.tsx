@@ -6,7 +6,7 @@ export function Hero() {
   return (
     <section className="grid grid-cols-2 min-h-[520px]">
       {/* Left — copy */}
-      <div className="flex flex-col justify-center px-20 py-16 pr-12 border-r border-border/40">
+      <div className="flex flex-col justify-center px-15 py-16 pr-12 border-r border-border/40">
         <Badge
           variant="secondary"
           className="w-fit mb-7 rounded-full bg-blue-50 text-blue-800 border-0

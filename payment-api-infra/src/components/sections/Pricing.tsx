@@ -9,7 +9,7 @@ export function Pricing() {
   const isAnnual = billing === 'annual'
 
   return (
-    <section className="bg-background px-20 py-[72px]">
+    <section className="bg-background px-15 py-[72px]">
       <p className="text-[12px] font-medium tracking-[0.08em] uppercase
                      text-blue-700 mb-3.5">
         Pricing

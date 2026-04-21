@@ -17,7 +17,7 @@ const ICON_MAP = {
 
 export function Features() {
   return (
-    <section className="bg-muted/30 px-20 py-[72px]">
+    <section className="bg-muted/30 px-15 py-[72px]">
       <p className="text-[12px] font-medium tracking-[0.08em] uppercase
                      text-blue-700 mb-3.5">
         Features
